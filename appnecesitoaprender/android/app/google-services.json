@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "919701055584",
+    "project_id": "examen-a10ba",
+    "storage_bucket": "examen-a10ba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:919701055584:android:2f0add6464cbd81c80fb05",
+        "android_client_info": {
+          "package_name": "com.example.appnecesitoaprender"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZzPRMEPZJ6HjcRq7H3wDkRUqj2KMCUu4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
